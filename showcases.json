@@ -714,5 +714,22 @@
     "license_text": "Proprietary License",
     "license_type": "closed",
     "story_link": ""
+  },
+  {
+    "app_title": "OpenRevo",
+    "app_company": "faintonce",
+    "app_description": "Ultra-lightweight (~4MB idle RAM) open-source laptop control center, game OSD, RGB studio, and dual-engine plugin hub built with Rust & Slint.",
+    "app_quote": "Migrating to Rust + Slint slashed our idle memory footprint from 100MB+ down to ~4MB with instant native responsiveness.",
+    "app_quote_author": "faintonce, Creator of OpenRevo",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-openrevo.jpg",
+    "image_alt": "Screenshot of OpenRevo laptop control center dashboard built with Rust and Slint",
+    "class_style": "col-2-row-2",
+    "category": "tools",
+    "git_link": "https://github.com/faintonce/open-revo",
+    "preview_link": "",
+    "doc_link": "",
+    "license_text": "GPL-3.0",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]
