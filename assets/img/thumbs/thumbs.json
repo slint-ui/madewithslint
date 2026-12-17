@@ -179,6 +179,11 @@
     "width": 780,
     "height": 477
   },
+  "systemtraymenu": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-systemtraymenu.png",
+    "width": 800,
+    "height": 479
+  },
   "tetris": {
     "source": "https://madewithslint.com/assets/img/madewithslint-tetris-light.png",
     "width": 328,
