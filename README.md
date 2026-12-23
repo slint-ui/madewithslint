@@ -101,3 +101,21 @@ and then run http.server
 ```shell
 python3 -m http.server
 ```
+
+## Where the gallery is published
+
+slint.dev/madewithslint builds its page from this repo: the website's deploy
+runs `generate_html.py` with its own template and serves the images itself:
+
+```shell
+python3 generate_html.py --template ../output/madewithslint.html --output ../output/madewithslint.html \
+    --image-dir ../output/assets/img/madewithslint --image-url /assets/img/madewithslint/
+```
+
+`--image-dir` copies the screenshots and thumbnails the gallery shows, and
+`--image-url` is where they are served. Without the two options the images
+load from madewithslint.com, as in `index.html` here.
+
+A push to `main` that changes the gallery runs the website's deploy
+(`.github/workflows/deploy-website.yml`), so slint.dev shows the change within
+minutes. That needs the `WEBSITE_DEPLOY_TOKEN` secret.

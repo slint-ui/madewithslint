@@ -1,5 +1,6 @@
 import json
 import argparse
+import shutil
 import os
 import re
 
@@ -48,11 +49,26 @@ CATEGORIES = {
     "components": "Components",
 }
 
-# Card images: the 800px WebP thumbnails make_thumbs.py writes, served from
-# madewithslint.com so they resolve on both sites. thumbs.json gives each one's
-# size; an entry without a thumbnail uses its image_src as before.
-THUMB_BASE = "https://madewithslint.com/assets/img/thumbs/"
-THUMB_MANIFEST = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'img', 'thumbs', 'thumbs.json')
+# Card images: the 800px WebP thumbnails make_thumbs.py writes, plus the
+# screenshots in assets/img that image_src points to. thumbs.json gives each
+# thumbnail's size; an entry without one uses its image_src as before.
+# By default they are served from madewithslint.com. A host page can serve them
+# itself instead: --image-dir copies the ones the gallery uses and --image-url
+# says where they are served, so its gallery doesn't depend on this site.
+IMG_URL = "https://madewithslint.com/assets/img/"
+IMG_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'assets', 'img')
+THUMB_MANIFEST = os.path.join(IMG_DIR, 'thumbs', 'thumbs.json')
+
+
+def local_image(url):
+    """The path under assets/img of an image this repo serves, or None."""
+    return url[len(IMG_URL):] if url.startswith(IMG_URL) else None
+
+
+def image_url(url, base):
+    """url, moved to base when the image is one of ours and a base is given."""
+    rel = local_image(url)
+    return base + rel if base and rel is not None else url
 
 # Cards in the first row load straight away; the rest wait until scrolled near.
 EAGER_CARDS = 4
@@ -74,7 +90,7 @@ def load_thumbs():
         return {}
 
 
-def image_tag(app_data, app_id, thumbs, eager):
+def image_tag(app_data, app_id, thumbs, eager, base=None):
     """The card image: the thumbnail when there is one for this image_src.
 
     If the thumbnail fails to load (not deployed yet, say) the image falls back
@@ -86,16 +102,16 @@ def image_tag(app_data, app_id, thumbs, eager):
     thumb = thumbs.get(app_id)
     loading = 'eager' if eager else 'lazy'
     if thumb and thumb.get('source') == image_src:
-        src = THUMB_BASE + app_id + '.webp'
+        src = (base or IMG_URL) + 'thumbs/' + app_id + '.webp'
         size = f' width="{thumb["width"]}" height="{thumb["height"]}"'
-        fallback = f' data-fallback="{image_src}"'
+        fallback = f' data-fallback="{image_url(image_src, base)}"'
     else:
-        src, size, fallback = image_src, '', ''
+        src, size, fallback = image_url(image_src, base), '', ''
     return (f'<img src="{src}" alt="{image_alt}"{size} loading="{loading}" decoding="async"{fallback} '
             f'onload="mwsImg(this)" onerror="mwsImg(this, true)">')
 
 
-def generate_html(app_data, thumbs=None, eager=False):
+def generate_html(app_data, thumbs=None, eager=False, base=None):
     """Generate HTML for an application entry.
 
     Every card has the same shape: screenshot, product name, author or company,
@@ -137,7 +153,7 @@ def generate_html(app_data, thumbs=None, eager=False):
     secondary = actions[1:]
 
     # The screenshot doubles as a click target for the main link.
-    img_tag = image_tag(app_data, app_id, thumbs or {}, eager)
+    img_tag = image_tag(app_data, app_id, thumbs or {}, eager, base)
     header_media = (f'<a href="{primary[0]}" target="_blank" rel="noopener">{img_tag}</a>'
                     if primary else img_tag)
 
@@ -254,7 +270,7 @@ def filter_html(categories):
             + f'<div class="mws-filter-bar"><div class="mws-filter" role="group" aria-label="Filter by category">{labels}</div></div>'), css
 
 
-def generate_html_for_all_apps(data):
+def generate_html_for_all_apps(data, base=None):
     valid = []
     for app in data:
         if is_valid(app):  # Only generate HTML for valid entries
@@ -287,7 +303,7 @@ def generate_html_for_all_apps(data):
                 <div class="col-wrap">"""
     thumbs = load_thumbs()
     for i, app in enumerate(valid):
-        html_output += generate_html(app, thumbs, eager=i < EAGER_CARDS)
+        html_output += generate_html(app, thumbs, eager=i < EAGER_CARDS, base=base)
     html_output += f"""
                 </div><!-- .col-wrap -->
                 <script>{STICKY_JS}</script>
@@ -307,14 +323,39 @@ def replace_placeholder_in_html(template_file_path, html_file_path, placeholder,
     with open(html_file_path, 'w') as file:
         file.write(updated_content)
 
-def main(json_file_path, template_file_path, html_file_path):
+def copy_images(data, dest):
+    """Copy the screenshots and thumbnails the gallery shows into dest."""
+    thumbs = load_thumbs()
+    wanted = set()
+    for app in data:
+        if not is_valid(app):
+            continue
+        rel = local_image(app['image_src'])
+        if rel is not None:
+            wanted.add(rel)
+        app_id = convert_to_html_id(app['app_title'])
+        if thumbs.get(app_id, {}).get('source') == app['image_src']:
+            wanted.add(f'thumbs/{app_id}.webp')
+    for rel in sorted(wanted):
+        src = os.path.join(IMG_DIR, rel)
+        if not os.path.exists(src):
+            print(f'Missing image {rel}; its card will not load it')
+            continue
+        os.makedirs(os.path.dirname(os.path.join(dest, rel)), exist_ok=True)
+        shutil.copy2(src, os.path.join(dest, rel))
+
+
+def main(json_file_path, template_file_path, html_file_path, image_dir=None, image_base=None):
     placeholder = '<?applications?>'
 
     # Load data from JSON
     data = load_data_from_json(json_file_path)
 
+    if image_dir:
+        copy_images(data, image_dir)
+
     # Generate HTML for all the valid applications in the JSON array
-    html_code = generate_html_for_all_apps(data)
+    html_code = generate_html_for_all_apps(data, image_base)
 
     # Replace the placeholder in the HTML file
     replace_placeholder_in_html(template_file_path, html_file_path, placeholder, html_code)
@@ -325,9 +366,15 @@ if __name__ == '__main__':
     parser.add_argument('--json', default='showcases.json', help='Path to the JSON file with application data')
     parser.add_argument('--template', default='template.html', help='The tenplate HTML file that should be used')
     parser.add_argument('--output', default='index.html', help='The HTML file that should be created')
-    
+    parser.add_argument('--image-dir', help='Copy the images the gallery shows into this directory')
+    parser.add_argument('--image-url', help='URL the --image-dir images are served at, ending in /')
+
     # Parse command line arguments
     args = parser.parse_args()
+    if bool(args.image_dir) != bool(args.image_url):
+        parser.error('--image-dir and --image-url go together')
+    if args.image_url and not args.image_url.endswith('/'):
+        parser.error('--image-url must end in /')
 
     # Call the main function with the provided file paths
-    main(args.json, args.template, args.output)
+    main(args.json, args.template, args.output, args.image_dir, args.image_url)
