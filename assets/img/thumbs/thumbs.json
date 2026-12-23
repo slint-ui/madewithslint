@@ -9,10 +9,30 @@
     "width": 800,
     "height": 466
   },
+  "aletheia": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-aletheia.jpg",
+    "width": 800,
+    "height": 498
+  },
+  "archinstall-zfs": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-archinstall-zfs.jpg",
+    "width": 800,
+    "height": 534
+  },
   "assisted-remote-and-autonomous-rail-vehicles": {
     "source": "https://madewithslint.com/assets/img/madewithslint-otiv-three.png",
     "width": 600,
     "height": 360
+  },
+  "awj": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-awj.jpg",
+    "width": 800,
+    "height": 528
+  },
+  "baucord": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-baucord.jpg",
+    "width": 800,
+    "height": 512
   },
   "bsp-stm32f429-dk": {
     "source": "https://madewithslint.com/assets/img/bsp-for-stm32f429i-discover-kit.jpeg",
@@ -34,6 +54,11 @@
     "width": 800,
     "height": 480
   },
+  "clipo": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-clipo.jpg",
+    "width": 800,
+    "height": 546
+  },
   "clockworks": {
     "source": "https://madewithslint.com/assets/img/madewithslint-clockworks.png",
     "width": 800,
@@ -54,10 +79,20 @@
     "width": 800,
     "height": 572
   },
+  "ctrlassist": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-ctrlassist.jpg",
+    "width": 800,
+    "height": 533
+  },
   "daw-plugin": {
     "source": "https://slint.dev/success/wesaudio-daw/eclipse_eqs_4.jpg",
     "width": 800,
     "height": 437
+  },
+  "device": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-device.jpg",
+    "width": 800,
+    "height": 431
   },
   "dispute": {
     "source": "https://madewithslint.com/assets/img/madewithslint-dispute.jpg",
@@ -79,6 +114,11 @@
     "width": 800,
     "height": 1422
   },
+  "favnyr": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-favnyr.jpg",
+    "width": 800,
+    "height": 430
+  },
   "featherplay": {
     "source": "https://madewithslint.com/assets/img/madewithslint-featherplay.png",
     "width": 800,
@@ -98,6 +138,11 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-fractal-explorer.png",
     "width": 800,
     "height": 601
+  },
+  "furinar": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-furinar.jpg",
+    "width": 800,
+    "height": 816
   },
   "game-bub": {
     "source": "https://eli.lipsitz.net/posts/introducing-gamebub/media/metroid-zero-mission-from-cartridge-poster.jpg",
@@ -119,10 +164,25 @@
     "width": 800,
     "height": 748
   },
+  "hpr": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-hpr.jpg",
+    "width": 800,
+    "height": 431
+  },
   "imagesieve": {
     "source": "https://madewithslint.com/assets/img/madewithslint-imagesieve.png",
     "width": 800,
     "height": 422
+  },
+  "indicatrix": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-indicatrix.jpg",
+    "width": 800,
+    "height": 480
+  },
+  "keibidrop": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-keibidrop.jpg",
+    "width": 800,
+    "height": 552
   },
   "koharu": {
     "source": "https://madewithslint.com/assets/img/madewithslint-koharu.png",
@@ -154,6 +214,11 @@
     "width": 800,
     "height": 719
   },
+  "niri-dash": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-niri-dash.jpg",
+    "width": 800,
+    "height": 450
+  },
   "openrevo": {
     "source": "https://madewithslint.com/assets/img/madewithslint-openrevo.jpg",
     "width": 800,
@@ -174,6 +239,11 @@
     "width": 800,
     "height": 530
   },
+  "pear-configurator": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-pear-configurator.jpg",
+    "width": 800,
+    "height": 589
+  },
   "povver": {
     "source": "https://madewithslint.com/assets/img/madewithslint-povver.jpg",
     "width": 800,
@@ -184,10 +254,30 @@
     "width": 800,
     "height": 434
   },
+  "rai-pal": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-rai-pal.jpg",
+    "width": 800,
+    "height": 534
+  },
+  "raptor": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-raptor.jpg",
+    "width": 800,
+    "height": 420
+  },
   "sast-evento": {
     "source": "https://madewithslint.com/assets/img/madewithslint-sast-evento.png",
     "width": 800,
     "height": 573
+  },
+  "slidal": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-slidal.jpg",
+    "width": 800,
+    "height": 429
+  },
+  "slintplot": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-slintplot.jpg",
+    "width": 800,
+    "height": 358
   },
   "snake": {
     "source": "https://madewithslint.com/assets/img/madewithslint-snake.png",
@@ -198,6 +288,26 @@
     "source": "https://madewithslint.com/assets/img/madewithslint_snake_game.png",
     "width": 800,
     "height": 642
+  },
+  "solitito": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-solitito.jpg",
+    "width": 800,
+    "height": 538
+  },
+  "soulcrafted-slicer": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-soulcrafted-slicer.jpg",
+    "width": 800,
+    "height": 582
+  },
+  "starfall": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-starfall.jpg",
+    "width": 800,
+    "height": 647
+  },
+  "sunlit-earth": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-sunlit-earth.jpg",
+    "width": 800,
+    "height": 496
   },
   "surrealismui": {
     "source": "https://madewithslint.com/assets/img/madewithslint-surrealismui.png",
@@ -213,6 +323,16 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-tetris-light.png",
     "width": 328,
     "height": 764
+  },
+  "tidemark": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-tidemark.jpg",
+    "width": 800,
+    "height": 655
+  },
+  "tisvlay": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-tisvlay.jpg",
+    "width": 800,
+    "height": 533
   },
   "tomotroid": {
     "source": "https://madewithslint.com/assets/img/madewithslint-tomotroid.png",
