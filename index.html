@@ -132,6 +132,12 @@
    rules -- `a { color: inherit }`, `h3 { font-weight }`, `section { padding }`
    -- don't reach into the cards. */
 
+/* Positioned ancestors for the absolute boxes below (filter radios, hidden link
+   labels). Without one they resolve against the page, and Safari places them
+   at their unfragmented spot inside the CSS columns, far below the gallery,
+   leaving empty scroll space under the footer. */
+section.mws-gallery, .mws-gallery .application-item { position: relative; }
+
 section.mws-gallery { margin: 0; padding: 0; text-align: left;
   --mws-card: var(--card, #fff);
   --mws-line: var(--line, rgba(18, 28, 38, 0.10));
@@ -311,21 +317,6 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                         </div>
                     </div><!-- .application-item -->
 
-                    <!-- SystemTrayMenu -->
-                    <div id="systemtraymenu" class="application-item col-3-row-1" data-category="productivity">
-                        <div class="application-content">
-                            <div class="application-header">
-                                <a href="https://SystemTrayMenu.com/en.html?ref=madewithslint" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/systemtraymenu.webp" alt="SystemTrayMenu: a folder menu with Documents, Music, Photos and Projects; Projects and its subfolder Website open as columns next to it" width="800" height="479" loading="eager" decoding="async" data-fallback="https://madewithslint.com/assets/img/madewithslint-systemtraymenu.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
-                            </div>
-                            <div class="application-body">
-                                <h3 class="application-title">SystemTrayMenu</h3>
-                                <h4 class="application-company">Markus Hofknecht</h4>
-                                <p class="application-description">Opens any folder as a menu from the taskbar or menu bar in about 5 ms, with columns and type-to-filter. Windows, macOS, Linux.</p>
-                                <div class="application-actions"><a class="application-primary" href="https://SystemTrayMenu.com/en.html?ref=madewithslint" target="_blank" rel="noopener">Visit website <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
-                            </div>
-                        </div>
-                    </div><!-- .application-item -->
-
                     <!-- Assisted, Remote and Autonomous Rail Vehicles -->
                     <div id="assisted-remote-and-autonomous-rail-vehicles" class="application-item highlight" data-category="embedded">
                         <div class="application-content">
@@ -360,7 +351,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                     <div id="daw-plugin" class="application-item col-4-row-1" data-category="audio">
                         <div class="application-content">
                             <div class="application-header">
-                                <a href="https://slint.dev/success/wesaudio-daw.html" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/daw-plugin.webp" alt="DAW Plugin Image" width="800" height="437" loading="lazy" decoding="async" data-fallback="https://slint.dev/success/wesaudio-daw/eclipse_eqs_4.jpg" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                                <a href="https://slint.dev/success/wesaudio-daw.html" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/daw-plugin.webp" alt="DAW Plugin Image" width="800" height="437" loading="eager" decoding="async" data-fallback="https://slint.dev/success/wesaudio-daw/eclipse_eqs_4.jpg" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
                             </div>
                             <div class="application-body">
                                 <h3 class="application-title">DAW Plugin</h3>
@@ -382,6 +373,81 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                                 <h4 class="application-company">Viiri Audio</h4>
                                 <p class="application-description">Aava is a groundbreaking convolution plugin that allows you to adjust all IR parameters in real-time, even at audio rates.</p>
                                 <div class="application-actions"><a class="application-primary" href="https://slint.dev/success/viiri-audio.html" target="_blank" rel="noopener">Read customer story <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://viiri-audio.com/" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
+                            </div>
+                        </div>
+                    </div><!-- .application-item -->
+
+                    <!-- featherplay -->
+                    <div id="featherplay" class="application-item col-4-row-1" data-category="audio">
+                        <div class="application-content">
+                            <div class="application-header">
+                                <a href="https://github.com/candygoogy/featherplay" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/featherplay.webp" alt="Screenshot of featherplay's Home page in the dark theme, with the sidebar, a now-playing card and the player bar" width="800" height="500" loading="lazy" decoding="async" data-fallback="https://madewithslint.com/assets/img/madewithslint-featherplay.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                            </div>
+                            <div class="application-body">
+                                <h3 class="application-title">featherplay</h3>
+                                <h4 class="application-company">candygoogy</h4>
+                                <p class="application-description">A light, native Windows player for YouTube Music, with media keys, taskbar controls, a tray mini player, synced lyrics and scrobbling.</p>
+                                <div class="application-actions"><a class="application-primary" href="https://github.com/candygoogy/featherplay" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://featherplay.candygoogy.dev" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
+                            </div>
+                        </div>
+                    </div><!-- .application-item -->
+
+                    <!-- FinchGram -->
+                    <div id="finchgram" class="application-item col-4-row-1" data-category="productivity">
+                        <div class="application-content">
+                            <div class="application-header">
+                                <a href="https://github.com/FinchGram/FinchGram" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/finchgram.webp" alt="Screenshot of FinchGram in the light Workbench theme, with a chat list, open tabs, and a conversation" width="800" height="500" loading="lazy" decoding="async" data-fallback="https://raw.githubusercontent.com/FinchGram/FinchGram/main/docs/screenshots/workbench-light-chats.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                            </div>
+                            <div class="application-body">
+                                <h3 class="application-title">FinchGram</h3>
+                                <h4 class="application-company">Yumin Gui</h4>
+                                <p class="application-description">An unofficial open-source Telegram client for macOS, built with Rust and Slint.</p>
+                                <div class="application-actions"><a class="application-primary" href="https://github.com/FinchGram/FinchGram" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://www.finchgram.com" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
+                            </div>
+                        </div>
+                    </div><!-- .application-item -->
+
+                    <!-- dither-slint -->
+                    <div id="dither-slint" class="application-item col-4-row-1" data-category="components">
+                        <div class="application-content">
+                            <div class="application-header">
+                                <a href="https://lilaccflowerr.github.io/dither-slint/" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/dither-slint.webp" alt="Screenshot of dither-slint components: dithered buttons, a chart and a gradient background" width="800" height="489" loading="lazy" decoding="async" data-fallback="https://madewithslint.com/assets/img/madewithslint-dither-slint.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                            </div>
+                            <div class="application-body">
+                                <h3 class="application-title">dither-slint</h3>
+                                <h4 class="application-company">LilaccFlowerr</h4>
+                                <p class="application-description">50+ Slint components drawn in ordered dithering, with hover, press and idle effects made of the same dots. A port of Mvkweb's dither-sdk.</p>
+                                <div class="application-actions"><a class="application-primary" href="https://lilaccflowerr.github.io/dither-slint/" target="_blank" rel="noopener">Try it live <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://github.com/LilaccFlowerr/dither-slint" target="_blank" rel="noopener" class="app-act" title="View source"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/></svg><span class="app-act-label">View source</span></a></div></div>
+                            </div>
+                        </div>
+                    </div><!-- .application-item -->
+
+                    <!-- Echo -->
+                    <div id="echo" class="application-item col-3-row-1" data-category="productivity">
+                        <div class="application-content">
+                            <div class="application-header">
+                                <a href="https://github.com/Resister0/echoclip" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/echo.webp" alt="Screenshot of Echo's clip library with game clips sorted by day and a sidebar of game folders" width="800" height="434" loading="lazy" decoding="async" data-fallback="https://madewithslint.com/assets/img/madewithslint-echo.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                            </div>
+                            <div class="application-body">
+                                <h3 class="application-title">Echo</h3>
+                                <h4 class="application-company">Resister0</h4>
+                                <p class="application-description">Free, open-source game clipping for Windows and Linux: save your last moments with one key and share links that play in Discord.</p>
+                                <div class="application-actions"><a class="application-primary" href="https://github.com/Resister0/echoclip" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://echoclip.link" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
+                            </div>
+                        </div>
+                    </div><!-- .application-item -->
+
+                    <!-- SystemTrayMenu -->
+                    <div id="systemtraymenu" class="application-item col-3-row-1" data-category="productivity">
+                        <div class="application-content">
+                            <div class="application-header">
+                                <a href="https://SystemTrayMenu.com/en.html?ref=madewithslint" target="_blank" rel="noopener"><img src="https://madewithslint.com/assets/img/thumbs/systemtraymenu.webp" alt="SystemTrayMenu: a folder menu with Documents, Music, Photos and Projects; Projects and its subfolder Website open as columns next to it" width="800" height="479" loading="lazy" decoding="async" data-fallback="https://madewithslint.com/assets/img/madewithslint-systemtraymenu.png" onload="mwsImg(this)" onerror="mwsImg(this, true)"></a>
+                            </div>
+                            <div class="application-body">
+                                <h3 class="application-title">SystemTrayMenu</h3>
+                                <h4 class="application-company">Markus Hofknecht</h4>
+                                <p class="application-description">Opens any folder as a menu from the taskbar or menu bar in about 5 ms, with columns and type-to-filter. Windows, macOS, Linux.</p>
+                                <div class="application-actions"><a class="application-primary" href="https://SystemTrayMenu.com/en.html?ref=madewithslint" target="_blank" rel="noopener">Visit website <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
                             </div>
                         </div>
                     </div><!-- .application-item -->
