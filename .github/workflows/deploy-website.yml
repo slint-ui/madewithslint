@@ -1,0 +1,63 @@
+# Rebuild slint.dev after a change here, so its #MadeWithSlint page shows it.
+# The website's deploy.yml checks out this repo and runs generate_html.py; it
+# otherwise only runs when the website itself changes.
+#
+# Uses the Slint Team GitHub App, as the website's deploy does: the variable
+# READ_WRITE_APP_ID and the secret READ_WRITE_PRIVATE_KEY. The App needs
+# Actions: read and write on slint-ui/website. Without the key the job is
+# skipped.
+
+name: Deploy website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - showcases.json
+      - generate_html.py
+      - assets/**
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check for the App key
+        id: key
+        env:
+          KEY: ${{ secrets.READ_WRITE_PRIVATE_KEY }}
+        run: echo "present=$([ -n "$KEY" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Generate a token
+        id: app-token
+        if: steps.key.outputs.present == 'true'
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.READ_WRITE_APP_ID }}
+          private-key: ${{ secrets.READ_WRITE_PRIVATE_KEY }}
+          repositories: website
+
+      # One deploy at a time: both push to slint-ui/www, and prod's deploy.yml
+      # has no retry when its push is rejected, so a parallel run makes it fail.
+      # Production first, then staging; a failed one doesn't stop the next.
+      - name: Run the website's deploys, one after the other
+        if: steps.key.outputs.present == 'true'
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+        run: |
+          status=0
+          for ref in prod master; do
+            since=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+            gh workflow run deploy.yml --repo slint-ui/website --ref "$ref"
+            id=""
+            for _ in $(seq 30); do
+              sleep 5
+              id=$(gh run list --repo slint-ui/website --workflow deploy.yml --branch "$ref" \
+                --event workflow_dispatch --created ">=$since" --limit 1 --json databaseId -q '.[0].databaseId')
+              [ -n "$id" ] && break
+            done
+            if [ -z "$id" ]; then echo "::error::no $ref deploy run appeared"; status=1; continue; fi
+            echo "$ref: https://github.com/slint-ui/website/actions/runs/$id"
+            gh run watch "$id" --repo slint-ui/website --exit-status > /dev/null || { echo "::error::$ref deploy failed"; status=1; }
+          done
+          exit $status
