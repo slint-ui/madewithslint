@@ -69,6 +69,11 @@
     "width": 800,
     "height": 1422
   },
+  "featherplay": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-featherplay.png",
+    "width": 800,
+    "height": 500
+  },
   "finchgram": {
     "source": "https://raw.githubusercontent.com/FinchGram/FinchGram/main/docs/screenshots/workbench-light-chats.png",
     "width": 800,
