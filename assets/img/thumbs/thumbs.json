@@ -64,6 +64,11 @@
     "width": 408,
     "height": 600
   },
+  "dither-slint": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-dither-slint.png",
+    "width": 800,
+    "height": 489
+  },
   "echo": {
     "source": "https://madewithslint.com/assets/img/madewithslint-echo.png",
     "width": 800,
@@ -73,6 +78,16 @@
     "source": "https://slint.dev/success/sksignet-evcharger/ready_screen_light.png",
     "width": 800,
     "height": 1422
+  },
+  "featherplay": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-featherplay.png",
+    "width": 800,
+    "height": 500
+  },
+  "finchgram": {
+    "source": "https://raw.githubusercontent.com/FinchGram/FinchGram/main/docs/screenshots/workbench-light-chats.png",
+    "width": 800,
+    "height": 500
   },
   "flectar-mail": {
     "source": "https://raw.githubusercontent.com/flectar/mail/main/resources/screenshots/desktop-light.png",

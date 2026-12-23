@@ -10,6 +10,12 @@
    rules -- `a { color: inherit }`, `h3 { font-weight }`, `section { padding }`
    -- don't reach into the cards. */
 
+/* Positioned ancestors for the absolute boxes below (filter radios, hidden link
+   labels). Without one they resolve against the page, and Safari places them
+   at their unfragmented spot inside the CSS columns, far below the gallery,
+   leaving empty scroll space under the footer. */
+section.mws-gallery, .mws-gallery .application-item { position: relative; }
+
 section.mws-gallery { margin: 0; padding: 0; text-align: left;
   --mws-card: var(--card, #fff);
   --mws-line: var(--line, rgba(18, 28, 38, 0.10));
