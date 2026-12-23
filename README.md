@@ -118,4 +118,5 @@ load from madewithslint.com, as in `index.html` here.
 
 A push to `main` that changes the gallery runs the website's deploy
 (`.github/workflows/deploy-website.yml`), so slint.dev shows the change within
-minutes. That needs the `WEBSITE_DEPLOY_TOKEN` secret.
+minutes. It uses the Slint Team GitHub App: the `READ_WRITE_APP_ID` variable
+and the `READ_WRITE_PRIVATE_KEY` secret.

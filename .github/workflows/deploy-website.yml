@@ -2,9 +2,10 @@
 # The website's deploy.yml checks out this repo and runs generate_html.py; it
 # otherwise only runs when the website itself changes.
 #
-# Needs the secret WEBSITE_DEPLOY_TOKEN: a token that may run workflows in
-# slint-ui/website (fine-grained, Actions: read and write). Without it the job
-# is skipped.
+# Uses the Slint Team GitHub App, as the website's deploy does: the variable
+# READ_WRITE_APP_ID and the secret READ_WRITE_PRIVATE_KEY. The App needs
+# Actions: read and write on slint-ui/website. Without the key the job is
+# skipped.
 
 name: Deploy website
 
@@ -26,14 +27,23 @@ jobs:
         # the website's deploy branches: staging and production
         ref: [master, prod]
     steps:
-      - name: Check for the token
-        id: token
+      - name: Check for the App key
+        id: key
         env:
-          TOKEN: ${{ secrets.WEBSITE_DEPLOY_TOKEN }}
-        run: echo "present=$([ -n "$TOKEN" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          KEY: ${{ secrets.READ_WRITE_PRIVATE_KEY }}
+        run: echo "present=$([ -n "$KEY" ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+
+      - name: Generate a token
+        id: app-token
+        if: steps.key.outputs.present == 'true'
+        uses: actions/create-github-app-token@v1
+        with:
+          app-id: ${{ vars.READ_WRITE_APP_ID }}
+          private-key: ${{ secrets.READ_WRITE_PRIVATE_KEY }}
+          repositories: website
 
       - name: Run the website's deploy
-        if: steps.token.outputs.present == 'true'
+        if: steps.key.outputs.present == 'true'
         env:
-          GH_TOKEN: ${{ secrets.WEBSITE_DEPLOY_TOKEN }}
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
         run: gh workflow run deploy.yml --repo slint-ui/website --ref ${{ matrix.ref }}
