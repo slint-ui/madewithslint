@@ -44,16 +44,6 @@
     "width": 800,
     "height": 445
   },
-  "coop": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-coop-widgets.png",
-    "width": 800,
-    "height": 601
-  },
-  "coop-local": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-coop-local-light.png",
-    "width": 800,
-    "height": 572
-  },
   "daw-plugin": {
     "source": "https://slint.dev/success/wesaudio-daw/eclipse_eqs_4.jpg",
     "width": 800,
@@ -124,11 +114,6 @@
     "width": 800,
     "height": 422
   },
-  "koharu": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-koharu.png",
-    "width": 800,
-    "height": 600
-  },
   "launcher": {
     "source": "https://madewithslint.com/assets/img/madewithslint-project-trains-launcher.png",
     "width": 800,
@@ -169,11 +154,6 @@
     "width": 800,
     "height": 434
   },
-  "parch-welcome-dorood": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-parch.png",
-    "width": 800,
-    "height": 530
-  },
   "povver": {
     "source": "https://madewithslint.com/assets/img/madewithslint-povver.jpg",
     "width": 800,
@@ -183,11 +163,6 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-raccoin.png",
     "width": 800,
     "height": 434
-  },
-  "sast-evento": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-sast-evento.png",
-    "width": 800,
-    "height": 573
   },
   "snake": {
     "source": "https://madewithslint.com/assets/img/madewithslint-snake.png",
@@ -228,11 +203,6 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-vivi-light.png",
     "width": 800,
     "height": 567
-  },
-  "websocket-reflector-x": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-WebSocketReflectorX.jpeg",
-    "width": 800,
-    "height": 474
   },
   "winalpha": {
     "source": "https://github.com/tadghh/transparent-windows/blob/main/examples/docs.png?raw=true",
