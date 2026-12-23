@@ -21,9 +21,10 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     strategy:
+      fail-fast: false
       matrix:
-        # the website's deploy branches: staging, the redesign, production
-        ref: [master, rebrand, prod]
+        # the website's deploy branches: staging and production
+        ref: [master, prod]
     steps:
       - name: Check for the token
         id: token
