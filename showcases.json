@@ -151,6 +151,23 @@
     "story_link": ""
   },
   {
+    "app_title": "SystemTrayMenu",
+    "app_company": "Markus Hofknecht",
+    "app_description": "Opens any folder as a menu from the taskbar or menu bar in about 5 ms, with columns and type-to-filter. Windows, macOS, Linux.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-systemtraymenu.png",
+    "image_alt": "SystemTrayMenu: a folder menu with Documents, Music, Photos and Projects; Projects and its subfolder Website open as columns next to it",
+    "class_style": "col-3-row-1",
+    "category": "productivity",
+    "git_link": "",
+    "preview_link": "",
+    "doc_link": "https://SystemTrayMenu.com/en.html?ref=madewithslint",
+    "license_text": "Proprietary License",
+    "license_type": "closed",
+    "story_link": ""
+  },
+  {
     "app_title": "WSL Dashboard",
     "app_company": "owu",
     "app_description": "A lightweight, low-memory dashboard for managing WSL (Windows Subsystem for Linux) instances, built with Rust and Slint.",
