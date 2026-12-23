@@ -134,6 +134,23 @@
     "story_link": ""
   },
   {
+    "app_title": "Echo",
+    "app_company": "Resister0",
+    "app_description": "Free, open-source game clipping for Windows and Linux: save your last moments with one key and share links that play in Discord.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-echo.png",
+    "image_alt": "Screenshot of Echo's clip library with game clips sorted by day and a sidebar of game folders",
+    "class_style": "col-3-row-1",
+    "category": "productivity",
+    "git_link": "https://github.com/Resister0/echoclip",
+    "preview_link": "",
+    "doc_link": "https://echoclip.link",
+    "license_text": "GPLv3",
+    "license_type": "open-source",
+    "story_link": ""
+  },
+  {
     "app_title": "WSL Dashboard",
     "app_company": "owu",
     "app_description": "A lightweight, low-memory dashboard for managing WSL (Windows Subsystem for Linux) instances, built with Rust and Slint.",
