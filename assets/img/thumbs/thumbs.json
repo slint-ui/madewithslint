@@ -338,5 +338,10 @@
     "source": "https://raw.githubusercontent.com/Jordan-Haidee/Zeedle/main/assets/p1.png",
     "width": 800,
     "height": 471
+  },
+  "zenith-player": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-zenith-player.jpg",
+    "width": 800,
+    "height": 544
   }
 }
