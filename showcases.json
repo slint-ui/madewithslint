@@ -1125,5 +1125,22 @@
     "license_text": "AGPLv3",
     "license_type": "open-source",
     "story_link": ""
+  },
+  {
+    "app_title": "Zenith Player",
+    "app_company": "tonieninja",
+    "app_description": "YouTube Music player for Windows, Linux and macOS with its own audio engine. About 30 MB of RAM with a song playing.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-zenith-player.jpg",
+    "image_alt": "Zenith Player showing synced lyrics, with the library on the left and the player bar below",
+    "class_style": "col-4-row-1",
+    "category": "audio",
+    "git_link": "https://github.com/tonieninja/zenith-player",
+    "preview_link": "",
+    "doc_link": "https://zenithplayer.me",
+    "license_text": "AGPLv3",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]
