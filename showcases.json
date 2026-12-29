@@ -1126,5 +1126,39 @@
     "license_text": "AGPLv3",
     "license_type": "open-source",
     "story_link": ""
+  },
+  {
+    "app_title": "PM Light",
+    "app_company": "Koval Yaroslav",
+    "app_description": "Unofficial Proton Mail desktop client for macOS, Windows and Linux. Decrypts mail locally, with Tor built in and no Bridge needed.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-pm-light.jpg",
+    "image_alt": "PM Light with the inbox list on the left and an open message on the right",
+    "class_style": "col-4-row-1",
+    "category": "productivity",
+    "git_link": "https://github.com/koval01/pm-light",
+    "preview_link": "",
+    "doc_link": "https://pm.koval-dev.org",
+    "license_text": "AGPLv3",
+    "license_type": "open-source",
+    "story_link": ""
+  },
+  {
+    "app_title": "Orbien",
+    "app_company": "lxien",
+    "app_description": "Tunnelling tool that exposes local services to the internet, from a ~5 MB binary. Desktop client in Slint.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-orbien.jpg",
+    "image_alt": "Orbien Desktop showing its Let's Encrypt certificates, with the navigation sidebar on the left",
+    "class_style": "col-4-row-1",
+    "category": "tools",
+    "git_link": "https://github.com/orbien-org/orbien",
+    "preview_link": "",
+    "doc_link": "https://orbien-org.github.io/orbien",
+    "license_text": "Apache 2.0",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]
