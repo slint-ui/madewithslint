@@ -1160,5 +1160,22 @@
     "license_text": "Apache 2.0",
     "license_type": "open-source",
     "story_link": ""
+  },
+  {
+    "app_title": "3Yiddish",
+    "app_company": "TripleUTech",
+    "app_description": "Yiddish speech-to-text for desktop and Android, with an editable right-to-left transcript and models that can run on your device.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-3yiddish.jpg",
+    "image_alt": "3Yiddish showing Yiddish voice notes with waveforms and their right-to-left transcripts",
+    "class_style": "col-4-row-1",
+    "category": "productivity",
+    "git_link": "https://gitlab.com/TripleU613/3Yiddish",
+    "preview_link": "",
+    "doc_link": "https://3yiddish.tripleu.org",
+    "license_text": "PolyForm Noncommercial 1.0.0",
+    "license_type": "closed",
+    "story_link": ""
   }
 ]

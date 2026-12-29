@@ -1,4 +1,9 @@
 {
+  "3yiddish": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-3yiddish.jpg",
+    "width": 800,
+    "height": 558
+  },
   "aava-convolution-plugin": {
     "source": "https://slint.dev/success/viiri-audio/aava.png",
     "width": 800,
