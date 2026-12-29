@@ -204,6 +204,11 @@
     "width": 800,
     "height": 543
   },
+  "orbien": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-orbien.jpg",
+    "width": 800,
+    "height": 556
+  },
   "ordinary": {
     "source": "https://madewithslint.com/assets/img/madewithslint-ordinary.png",
     "width": 800,
@@ -218,6 +223,11 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-pear-configurator.jpg",
     "width": 800,
     "height": 589
+  },
+  "pm-light": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-pm-light.jpg",
+    "width": 800,
+    "height": 512
   },
   "povver": {
     "source": "https://madewithslint.com/assets/img/madewithslint-povver.jpg",
