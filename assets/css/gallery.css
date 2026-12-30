@@ -77,6 +77,9 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
 @media (max-width: 1170px) { .mws-gallery .col-wrap { column-count: 2; } }
 @media (max-width: 750px)  { .mws-gallery .col-wrap { column-count: 1; } }
 
+/* the featured cards, above the columns */
+.mws-gallery .col-wrap.featured { column-count: auto; }
+
 /* ---- card ---- */
 .mws-gallery .application-item { display: flex; flex-direction: column; margin: 0 0 18px; overflow: hidden;
   break-inside: avoid; background: var(--mws-card); border: 1px solid var(--mws-line-2); border-radius: 16px;
@@ -136,8 +139,8 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
 .mws-gallery a:focus-visible { outline: 2px solid var(--mws-focus);
   outline-offset: 2px; }
 
-/* ---- the featured card spans every column: image left, copy right ---- */
-.mws-gallery .application-item.highlight { column-span: all; padding: 22px; }
+/* ---- the featured card is full width: image left, copy right ---- */
+.mws-gallery .application-item.highlight { padding: 22px; }
 .mws-gallery .highlight .application-content { flex-direction: row; align-items: center; gap: 32px; }
 .mws-gallery .highlight .application-header { flex: 1 1 40%; max-width: 40%; }
 .mws-gallery .highlight .application-header img { border-radius: 10px; object-fit: contain; }
