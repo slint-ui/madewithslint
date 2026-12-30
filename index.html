@@ -199,6 +199,9 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
 @media (max-width: 1170px) { .mws-gallery .col-wrap { column-count: 2; } }
 @media (max-width: 750px)  { .mws-gallery .col-wrap { column-count: 1; } }
 
+/* the featured cards, above the columns */
+.mws-gallery .col-wrap.featured { column-count: auto; }
+
 /* ---- card ---- */
 .mws-gallery .application-item { display: flex; flex-direction: column; margin: 0 0 18px; overflow: hidden;
   break-inside: avoid; background: var(--mws-card); border: 1px solid var(--mws-line-2); border-radius: 16px;
@@ -258,8 +261,8 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
 .mws-gallery a:focus-visible { outline: 2px solid var(--mws-focus);
   outline-offset: 2px; }
 
-/* ---- the featured card spans every column: image left, copy right ---- */
-.mws-gallery .application-item.highlight { column-span: all; padding: 22px; }
+/* ---- the featured card is full width: image left, copy right ---- */
+.mws-gallery .application-item.highlight { padding: 22px; }
 .mws-gallery .highlight .application-content { flex-direction: row; align-items: center; gap: 32px; }
 .mws-gallery .highlight .application-header { flex: 1 1 40%; max-width: 40%; }
 .mws-gallery .highlight .application-header img { border-radius: 10px; object-fit: contain; }
@@ -301,7 +304,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                 </style>
                 <script>function mwsImg(img,failed){if(failed&&img.dataset.fallback){var f=img.dataset.fallback;delete img.dataset.fallback;img.removeAttribute('width');img.removeAttribute('height');img.src=f;return;}var box=img.closest('.application-header');if(box)box.classList.add('is-loaded');}</script>
                 <input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-all" checked><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-embedded"><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-audio"><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-games"><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-tools"><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-productivity"><input type="radio" class="mws-radio" name="mws-cat" id="mws-cat-components"><div class="mws-sentinel" aria-hidden="true"></div><div class="mws-filter-bar"><div class="mws-filter" role="group" aria-label="Filter by category"><label for="mws-cat-all">All</label><label for="mws-cat-embedded">Embedded</label><label for="mws-cat-audio">Audio & music</label><label for="mws-cat-games">Games</label><label for="mws-cat-tools">Developer tools</label><label for="mws-cat-productivity">Productivity</label><label for="mws-cat-components">Components</label></div></div>
-                <div class="col-wrap">
+                <div class="col-wrap featured">
                     <!-- Concat -->
                     <div id="concat" class="application-item highlight" data-category="productivity">
                         <div class="application-content">
@@ -332,6 +335,8 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                         </div>
                     </div><!-- .application-item -->
 
+                </div><!-- .col-wrap -->
+                <div class="col-wrap">
                     <!-- EV Charger -->
                     <div id="ev-charger" class="application-item col-4-row-2" data-category="embedded">
                         <div class="application-content">

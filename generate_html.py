@@ -299,13 +299,24 @@ def generate_html_for_all_apps(data, base=None):
 {filter_css}
                 </style>
                 <script>{LOADER_JS}</script>
-                {filter_markup}
-                <div class="col-wrap">"""
+                {filter_markup}"""
+    # Featured cards get a wrapper of their own, above the columns. As
+    # column-span: all inside them, Safari left the card after them empty.
     thumbs = load_thumbs()
-    for i, app in enumerate(valid):
-        html_output += generate_html(app, thumbs, eager=i < EAGER_CARDS, base=base)
+    featured = [app for app in valid if 'highlight' in app['class_style'].split()]
+    regular = [app for app in valid if app not in featured]
+    i = 0
+    for wrap, apps in (('col-wrap featured', featured), ('col-wrap', regular)):
+        if not apps:
+            continue
+        html_output += f"""
+                <div class="{wrap}">"""
+        for app in apps:
+            html_output += generate_html(app, thumbs, eager=i < EAGER_CARDS, base=base)
+            i += 1
+        html_output += """
+                </div><!-- .col-wrap -->"""
     html_output += f"""
-                </div><!-- .col-wrap -->
                 <script>{STICKY_JS}</script>
             </section><!-- .applications -->\n"""
     return html_output
