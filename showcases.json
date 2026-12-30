@@ -1177,5 +1177,22 @@
     "license_text": "PolyForm Noncommercial 1.0.0",
     "license_type": "closed",
     "story_link": ""
+  },
+  {
+    "app_title": "Hoardling",
+    "app_company": "tinywifi",
+    "app_description": "A clipboard manager for Windows and macOS. Pick a few clips, then press the same shortcut in each field of a form to paste the next one.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-hoardling.jpg",
+    "image_alt": "Hoardling shows six clips. A message about moving the rehearsal to Thursday is selected, ready to paste into Mail.",
+    "class_style": "col-4-row-1",
+    "category": "productivity",
+    "git_link": "https://github.com/tinywifi/hoardling",
+    "preview_link": "",
+    "doc_link": "https://hoardling.tinywifi.cc/",
+    "license_text": "MIT",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]
