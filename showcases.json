@@ -1177,5 +1177,22 @@
     "license_text": "PolyForm Noncommercial 1.0.0",
     "license_type": "closed",
     "story_link": ""
+  },
+  {
+    "app_title": "NimbTray",
+    "app_company": "RemDee13",
+    "app_description": "A panel behind the MacBook notch with search, offline translation, per-app volume, AI limits and timers. About 24 MB of memory at rest.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://madewithslint.com/assets/img/madewithslint-nimbtray.jpg",
+    "image_alt": "NimbTray panel open at the top edge of the screen with music, volume, brightness, timer and AI limits",
+    "class_style": "col-3-row-1",
+    "category": "productivity",
+    "git_link": "https://github.com/RemDee13/NimbTray",
+    "preview_link": "",
+    "doc_link": "",
+    "license_text": "GPL-3.0-or-later",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]
