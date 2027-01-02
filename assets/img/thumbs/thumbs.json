@@ -54,6 +54,11 @@
     "width": 800,
     "height": 1280
   },
+  "cheip-os": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-cheip-os.jpg",
+    "width": 800,
+    "height": 538
+  },
   "chiptrack": {
     "source": "https://madewithslint.com/assets/img/madewithslint-chiptrack.png",
     "width": 800,
@@ -73,6 +78,11 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-concat.png",
     "width": 800,
     "height": 445
+  },
+  "crossdesk": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-crossdesk.jpg",
+    "width": 800,
+    "height": 630
   },
   "ctrlassist": {
     "source": "https://madewithslint.com/assets/img/madewithslint-ctrlassist.jpg",
@@ -114,6 +124,11 @@
     "width": 800,
     "height": 430
   },
+  "fcast": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-fcast.jpg",
+    "width": 800,
+    "height": 450
+  },
   "finchgram": {
     "source": "https://raw.githubusercontent.com/FinchGram/FinchGram/main/docs/screenshots/workbench-light-chats.png",
     "width": 800,
@@ -144,6 +159,11 @@
     "width": 800,
     "height": 450
   },
+  "greycard": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-greycard.jpg",
+    "width": 800,
+    "height": 492
+  },
   "guaviewer": {
     "source": "https://madewithslint.com/assets/img/madewithslint-guaviewer.png",
     "width": 800,
@@ -153,6 +173,11 @@
     "source": "https://madewithslint.com/assets/img/madewithslint_inkwatchy_calendar.jpeg",
     "width": 800,
     "height": 748
+  },
+  "hatchzip": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-hatchzip.jpg",
+    "width": 800,
+    "height": 539
   },
   "hpr": {
     "source": "https://madewithslint.com/assets/img/madewithslint-hpr.jpg",
@@ -174,15 +199,45 @@
     "width": 800,
     "height": 552
   },
+  "librepcb": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-librepcb.jpg",
+    "width": 800,
+    "height": 423
+  },
+  "livi": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-livi.jpg",
+    "width": 800,
+    "height": 480
+  },
+  "meatshell": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-meatshell.jpg",
+    "width": 800,
+    "height": 511
+  },
   "musi-lili": {
     "source": "https://codeberg.org/vivi-ui/pages/raw/branch/main/assets/lili-0-1-map-editor.png",
     "width": 800,
     "height": 719
   },
+  "music-player": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-music-player.jpg",
+    "width": 800,
+    "height": 516
+  },
+  "nexus-launcher": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-nexus-launcher.jpg",
+    "width": 800,
+    "height": 500
+  },
   "niri-dash": {
     "source": "https://madewithslint.com/assets/img/madewithslint-niri-dash.jpg",
     "width": 800,
     "height": 450
+  },
+  "opendj": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-opendj.jpg",
+    "width": 800,
+    "height": 500
   },
   "openrevo": {
     "source": "https://madewithslint.com/assets/img/madewithslint-openrevo.jpg",
@@ -198,6 +253,16 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-oxide.png",
     "width": 800,
     "height": 434
+  },
+  "patina": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-patina.jpg",
+    "width": 800,
+    "height": 450
+  },
+  "patinae": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-patinae.jpg",
+    "width": 800,
+    "height": 573
   },
   "pear-configurator": {
     "source": "https://madewithslint.com/assets/img/madewithslint-pear-configurator.jpg",
@@ -249,6 +314,11 @@
     "width": 800,
     "height": 582
   },
+  "spoolease": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-spoolease.jpg",
+    "width": 800,
+    "height": 450
+  },
   "starfall": {
     "source": "https://madewithslint.com/assets/img/madewithslint-starfall.jpg",
     "width": 800,
@@ -284,10 +354,20 @@
     "width": 800,
     "height": 1067
   },
+  "tunecall": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-tunecall.jpg",
+    "width": 800,
+    "height": 500
+  },
   "vivi": {
     "source": "https://madewithslint.com/assets/img/madewithslint-vivi-light.png",
     "width": 800,
     "height": 567
+  },
+  "vykar-backup": {
+    "source": "https://madewithslint.com/assets/img/madewithslint-vykar.jpg",
+    "width": 800,
+    "height": 568
   },
   "wsl-dashboard": {
     "source": "https://madewithslint.com/assets/img/madewithslint-wsl.png",
