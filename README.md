@@ -26,6 +26,7 @@ Each entry is composed of the following fields:
 - Preview Link
 - Doc Link
 - Success Story Link
+- App Store, Google Play and Microsoft Store Links: only when the version in the store is made with Slint
 - License Text
 - License Type
 
@@ -64,7 +65,10 @@ Create a PR to add the above info in the following JSON structure in showcases.j
       "doc_link": "URL to Product page",
       "license_text": "Type of license (Proprietary License, MIT, BSD, etc.)",
       "license_type": "Type of license (closed, source-available, open-source, dual)",
-      "story_link": "URL to success story"
+      "story_link": "URL to success story",
+      "app_store_link": "URL to the app in the App Store",
+      "play_store_link": "URL to the app in Google Play",
+      "microsoft_store_link": "URL to the app in the Microsoft Store"
     }
 ```
 

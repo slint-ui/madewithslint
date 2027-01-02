@@ -243,6 +243,13 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
   line-height: 1.6; color: var(--mws-muted); display: -webkit-box; -webkit-box-orient: vertical;
   -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
 
+/* the app stores an app is in, as small labels */
+.mws-gallery .application-stores { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; }
+.mws-gallery .application-stores a { padding: 3px 10px; border: 1px solid var(--mws-line-2); border-radius: 999px;
+  font-family: var(--mws-sans); font-size: 12.5px; font-weight: 500; line-height: 1.5; color: var(--mws-text);
+  text-decoration: none; }
+.mws-gallery .application-stores a:hover { background: rgba(127, 142, 150, 0.12); }
+
 /* ---- actions: one text link, then icon links on the same row ---- */
 .mws-gallery .application-actions { display: flex; align-items: center; justify-content: space-between;
   gap: 12px; margin-top: auto; }
@@ -405,7 +412,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">Flectar Mail</h3>
                                 <h4 class="application-company">Flectar</h4>
-                                <p class="application-description">A lightweight email client with mail, calendars and contacts, built natively in Rust with Slint. No WebViews; runs in as little as 20 MB of RAM.</p>
+                                <p class="application-description">A lightweight email client with mail, calendars and contacts, built natively in Rust with Slint. No WebViews; runs in as little as 20 MB of RAM.</p><div class="application-stores"><a href="https://play.google.com/store/apps/details?id=com.flectar.mail" target="_blank" rel="noopener">Google Play</a></div>
                                 <div class="application-actions"><a class="application-primary" href="https://github.com/flectar/mail" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://flectar.com/mail/" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
                             </div>
                         </div>
@@ -735,7 +742,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">SystemTrayMenu</h3>
                                 <h4 class="application-company">Markus Hofknecht</h4>
-                                <p class="application-description">Opens any folder as a menu from the taskbar or menu bar in about 5 ms, with columns and type-to-filter. Windows, macOS, Linux.</p>
+                                <p class="application-description">Opens any folder as a menu from the taskbar or menu bar in about 5 ms, with columns and type-to-filter. Windows, macOS, Linux.</p><div class="application-stores"><a href="https://apps.microsoft.com/detail/9N24F8ZBJMT1" target="_blank" rel="noopener">Microsoft Store</a></div>
                                 <div class="application-actions"><a class="application-primary" href="https://SystemTrayMenu.com/en.html?ref=madewithslint" target="_blank" rel="noopener">Visit website <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
                             </div>
                         </div>
@@ -855,7 +862,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">Echo</h3>
                                 <h4 class="application-company">Resister0</h4>
-                                <p class="application-description">Free, open-source game clipping for Windows and Linux: save your last moments with one key and share links that play in Discord.</p>
+                                <p class="application-description">Free, open-source game clipping for Windows and Linux: save your last moments with one key and share links that play in Discord.</p><div class="application-stores"><a href="https://apps.microsoft.com/detail/XPFPC5KBW7D2R6" target="_blank" rel="noopener">Microsoft Store</a></div>
                                 <div class="application-actions"><a class="application-primary" href="https://github.com/Resister0/echoclip" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://echoclip.link" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
                             </div>
                         </div>
@@ -930,7 +937,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">ImageSieve</h3>
                                 <h4 class="application-company">Florian Fetz</h4>
-                                <p class="application-description">Sort images by date taken and similarity, categorize them by creation date, and archive them to a target folder.</p>
+                                <p class="application-description">Sort images by date taken and similarity, categorize them by creation date, and archive them to a target folder.</p><div class="application-stores"><a href="https://apps.microsoft.com/detail/9NWLT9PHL39D" target="_blank" rel="noopener">Microsoft Store</a></div>
                                 <div class="application-actions"><a class="application-primary" href="https://github.com/Futsch1/image-sieve/" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
                             </div>
                         </div>
@@ -1050,8 +1057,8 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">TuneCall</h3>
                                 <h4 class="application-company">David Faure</h4>
-                                <p class="application-description">A song finder for musicians: type a title and it opens your scanned songbook at the right page. For iPad and Android tablets.</p>
-                                <div class="application-actions"><a class="application-primary" href="https://github.com/dfaure/tunecall" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://apps.apple.com/us/app/tunecall/id6840718499" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
+                                <p class="application-description">A song finder for musicians: type a title and it opens your scanned songbook at the right page. For iPad and Android tablets.</p><div class="application-stores"><a href="https://apps.apple.com/us/app/tunecall/id6840718499" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.tunecall.app" target="_blank" rel="noopener">Google Play</a></div>
+                                <div class="application-actions"><a class="application-primary" href="https://github.com/dfaure/tunecall" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
                             </div>
                         </div>
                     </div><!-- .application-item -->
@@ -1080,7 +1087,7 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
                             <div class="application-body">
                                 <h3 class="application-title">Indicatrix</h3>
                                 <h4 class="application-company">Niklas Gussek</h4>
-                                <p class="application-description">A gemstone faceting suite: design and optimize cuts, plan stones from rough, and render them with a spectral path tracer on CPU and GPU.</p>
+                                <p class="application-description">A gemstone faceting suite: design and optimize cuts, plan stones from rough, and render them with a spectral path tracer on CPU and GPU.</p><div class="application-stores"><a href="https://play.google.com/store/apps/details?id=com.indicatrixsuite.mobile" target="_blank" rel="noopener">Google Play</a><a href="https://apps.microsoft.com/detail/9PF7KR401SNC" target="_blank" rel="noopener">Microsoft Store</a></div>
                                 <div class="application-actions"><a class="application-primary" href="https://github.com/suitable-name/indicatrix" target="_blank" rel="noopener">View source <svg class="app-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><div class="application-cta"><a href="https://www.pleochroma.com" target="_blank" rel="noopener" class="app-act" title="Visit website"><svg class="app-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18z"/></svg><span class="app-act-label">Visit website</span></a></div></div>
                             </div>
                         </div>

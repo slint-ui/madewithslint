@@ -49,6 +49,13 @@ CATEGORIES = {
     "components": "Components",
 }
 
+# App stores an entry can link to, in display order: field -> label.
+STORES = {
+    "app_store_link": "App Store",
+    "play_store_link": "Google Play",
+    "microsoft_store_link": "Microsoft Store",
+}
+
 # Card images: the 800px WebP thumbnails make_thumbs.py writes, plus the
 # screenshots in assets/img that image_src points to. thumbs.json gives each
 # thumbnail's size; an entry without one uses its image_src as before.
@@ -115,8 +122,8 @@ def generate_html(app_data, thumbs=None, eager=False, base=None):
     """Generate HTML for an application entry.
 
     Every card has the same shape: screenshot, product name, author or company,
-    a short description, then one row of actions. The first available link is
-    the main text link, in this priority order:
+    a short description, the app stores it is in, then one row of actions. The
+    first available link is the main text link, in this priority order:
 
         customer story > live demo > source > website
 
@@ -171,6 +178,10 @@ def generate_html(app_data, thumbs=None, eager=False, base=None):
             secondary_html = f'<div class="application-cta">{links}</div>'
         actions_html = f'<div class="application-actions">{primary_html}{secondary_html}</div>'
 
+    stores = ''.join(f'<a href="{app_data[field]}" target="_blank" rel="noopener">{label}</a>'
+                     for field, label in STORES.items() if app_data.get(field))
+    stores_html = f'<div class="application-stores">{stores}</div>' if stores else ''
+
     category_attr = f' data-category="{category}"' if category else ''
 
     html_template = f"""
@@ -183,7 +194,7 @@ def generate_html(app_data, thumbs=None, eager=False, base=None):
                             <div class="application-body">
                                 <h3 class="application-title">{app_title}</h3>
                                 <h4 class="application-company">{app_company}</h4>
-                                <p class="application-description">{app_description}</p>
+                                <p class="application-description">{app_description}</p>{stores_html}
                                 {actions_html}
                             </div>
                         </div>
