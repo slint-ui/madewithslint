@@ -1177,5 +1177,22 @@
     "license_text": "PolyForm Noncommercial 1.0.0",
     "license_type": "closed",
     "story_link": ""
+  },
+  {
+    "app_title": "Turnmere",
+    "app_company": "Deepshah0308",
+    "app_description": "Turns an iPhone 5S into a music player: Jellyfin, radio and your own songs, by touch or click wheel, on a small Linux.",
+    "app_quote": "",
+    "app_quote_author": "",
+    "image_src": "https://deepshah0308.github.io/turnmere/screens.png",
+    "image_alt": "Six Turnmere screens on an iPhone 5S: home, control center, Jellyfin, songs, now playing and the lock screen",
+    "class_style": "col-4-row-1",
+    "category": "audio",
+    "git_link": "https://github.com/Deepshah0308/turnmere",
+    "preview_link": "",
+    "doc_link": "https://deepshah0308.github.io/turnmere/",
+    "license_text": "GPLv3",
+    "license_type": "open-source",
+    "story_link": ""
   }
 ]

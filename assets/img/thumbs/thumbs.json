@@ -324,6 +324,11 @@
     "width": 800,
     "height": 1067
   },
+  "turnmere": {
+    "source": "https://deepshah0308.github.io/turnmere/screens.png",
+    "width": 800,
+    "height": 227
+  },
   "tymoz": {
     "source": "https://madewithslint.com/assets/img/madewithslint-tymoz-light.png",
     "width": 800,
