@@ -174,26 +174,6 @@
     "width": 800,
     "height": 552
   },
-  "launcher": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-project-trains-launcher.png",
-    "width": 800,
-    "height": 267
-  },
-  "market-prices": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-market-prices.png",
-    "width": 758,
-    "height": 394
-  },
-  "mastermind": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-mastermind.gif",
-    "width": 400,
-    "height": 1014
-  },
-  "minesweeper": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-minesweeper.png",
-    "width": 652,
-    "height": 872
-  },
   "musi-lili": {
     "source": "https://codeberg.org/vivi-ui/pages/raw/branch/main/assets/lili-0-1-map-editor.png",
     "width": 800,
@@ -214,11 +194,6 @@
     "width": 800,
     "height": 556
   },
-  "ordinary": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-ordinary.png",
-    "width": 800,
-    "height": 1067
-  },
   "oxide-manager": {
     "source": "https://madewithslint.com/assets/img/madewithslint-oxide.png",
     "width": 800,
@@ -233,11 +208,6 @@
     "source": "https://madewithslint.com/assets/img/madewithslint-pm-light.jpg",
     "width": 800,
     "height": 512
-  },
-  "povver": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-povver.jpg",
-    "width": 800,
-    "height": 450
   },
   "raccoin": {
     "source": "https://madewithslint.com/assets/img/madewithslint-raccoin.png",
@@ -269,11 +239,6 @@
     "width": 404,
     "height": 757
   },
-  "snake-game": {
-    "source": "https://madewithslint.com/assets/img/madewithslint_snake_game.png",
-    "width": 800,
-    "height": 642
-  },
   "solitito": {
     "source": "https://madewithslint.com/assets/img/madewithslint-solitito.jpg",
     "width": 800,
@@ -304,11 +269,6 @@
     "width": 800,
     "height": 479
   },
-  "tetris": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-tetris-light.png",
-    "width": 328,
-    "height": 764
-  },
   "tidemark": {
     "source": "https://madewithslint.com/assets/img/madewithslint-tidemark.jpg",
     "width": 800,
@@ -324,20 +284,10 @@
     "width": 800,
     "height": 1067
   },
-  "tymoz": {
-    "source": "https://madewithslint.com/assets/img/madewithslint-tymoz-light.png",
-    "width": 800,
-    "height": 580
-  },
   "vivi": {
     "source": "https://madewithslint.com/assets/img/madewithslint-vivi-light.png",
     "width": 800,
     "height": 567
-  },
-  "winalpha": {
-    "source": "https://github.com/tadghh/transparent-windows/blob/main/examples/docs.png?raw=true",
-    "width": 800,
-    "height": 920
   },
   "wsl-dashboard": {
     "source": "https://madewithslint.com/assets/img/madewithslint-wsl.png",
