@@ -133,9 +133,7 @@
    -- don't reach into the cards. */
 
 /* Positioned ancestors for the absolute boxes below (filter radios, hidden link
-   labels). Without one they resolve against the page, and Safari places them
-   at their unfragmented spot inside the CSS columns, far below the gallery,
-   leaving empty scroll space under the footer. */
+   labels). Without one they resolve against the page. */
 section.mws-gallery, .mws-gallery .application-item { position: relative; }
 
 section.mws-gallery { margin: 0; padding: 0; text-align: left;
@@ -194,23 +192,24 @@ section.mws-gallery { margin: 0; padding: 0; text-align: left;
   .mws-gallery .mws-radio { visibility: hidden; }
 }
 
-/* ---- masonry: CSS columns, reading order runs down each column ---- */
-.mws-gallery .col-wrap { display: block; column-count: 3; column-gap: 18px; }
-@media (max-width: 1170px) { .mws-gallery .col-wrap { column-count: 2; } }
-@media (max-width: 750px)  { .mws-gallery .col-wrap { column-count: 1; } }
+/* ---- grid: reading order runs along each row, so the first apps in
+   showcases.json are the ones on top ---- */
+.mws-gallery .col-wrap { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 18px; }
+@media (max-width: 1170px) { .mws-gallery .col-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 750px)  { .mws-gallery .col-wrap { grid-template-columns: minmax(0, 1fr); } }
 
-/* the featured cards, above the columns */
-.mws-gallery .col-wrap.featured { column-count: auto; }
+/* the featured cards, above the grid */
+.mws-gallery .col-wrap.featured { grid-template-columns: minmax(0, 1fr); }
 
 /* ---- card ---- */
 .mws-gallery .application-item { display: flex; flex-direction: column; margin: 0 0 18px; overflow: hidden;
-  break-inside: avoid; background: var(--mws-card); border: 1px solid var(--mws-line-2); border-radius: 16px;
+  background: var(--mws-card); border: 1px solid var(--mws-line-2); border-radius: 16px;
   color: var(--mws-text); }
 .mws-gallery .application-content { display: flex; flex-direction: column; width: 100%; height: 100%; }
 .mws-gallery .application-header { position: relative; }
 .mws-gallery .application-header img { display: block; width: 100%; height: auto; }
 /* one image box for every regular card, so screenshots of any shape line up
-   and lazy-loaded images don't reflow the columns */
+   and lazy-loaded images don't reflow the grid */
 .mws-gallery .application-item:not(.highlight) .application-header { aspect-ratio: 16 / 10; overflow: hidden;
   background: var(--mws-image-bg); }
 .mws-gallery .application-item:not(.highlight) .application-header img { height: 100%; object-fit: cover; }

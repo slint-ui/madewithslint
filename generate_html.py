@@ -300,8 +300,7 @@ def generate_html_for_all_apps(data, base=None):
                 </style>
                 <script>{LOADER_JS}</script>
                 {filter_markup}"""
-    # Featured cards get a wrapper of their own, above the columns. As
-    # column-span: all inside them, Safari left the card after them empty.
+    # Featured cards get a full-width wrapper of their own, above the grid.
     thumbs = load_thumbs()
     featured = [app for app in valid if 'highlight' in app['class_style'].split()]
     regular = [app for app in valid if app not in featured]
